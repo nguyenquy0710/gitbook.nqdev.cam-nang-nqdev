@@ -316,4 +316,3 @@
 * [Affiliate](affiliate/README.md)
   * [eSMS.vn: Giải pháp SMS Marketing hiệu quả cùng các chương trình ưu đãi hấp dẫn](affiliate/esms.vn-giai-phap-sms-marketing-hieu-qua-cung-cac-chuong-trinh-uu-dai-hap-dan.md)
   * [Kira AI: Nền tảng API AI toàn diện cho lập trình viên và doanh nghiệp](affiliate/kiraai.vn-nen-tang-api-ai-toan-dien-cho-lap-trinh-vien.md)
-  * [Vilao AI: Chương trình Affiliate và cách kiếm tiền cùng API AI đa mô hình](affiliate/vilao-ai-affiliate-kiem-tien-api-ai.md)

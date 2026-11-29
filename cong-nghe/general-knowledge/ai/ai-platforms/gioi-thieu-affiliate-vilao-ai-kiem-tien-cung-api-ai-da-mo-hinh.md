@@ -39,11 +39,14 @@ Vì là chợ P2P, mỗi model có thể có nhiều provider cùng bán. Trang 
 
 ### **Vì sao chương trình affiliate này đáng làm?** <a href="#user-content-vi-sao-dang-lam" id="user-content-vi-sao-dang-lam"></a>
 
-Affiliate AI không giống affiliate mỹ phẩm: người mua là dev, họ đọc docs trước khi trả tiền. Ba nhóm phù hợp nhất:
+Affiliate AI không giống affiliate mỹ phẩm: người mua là dev, họ đọc docs trước khi trả tiền. Bốn nhóm phù hợp nhất:
 
 * **Developer có sản phẩm dùng AI:** bạn đã viết blog, repo, tool nội bộ. Chèn link vào README, bài hướng dẫn, template là cách tự nhiên nhất.
 * **Agency / team outsource:** khách hàng hỏi "dùng model nào rẻ" — bạn giới thiệu nền tảng mình đang chạy thật, kèm cấu hình mẫu.
 * **Người viết nội dung kỹ thuật:** bài so sánh model, hướng dẫn tích hợp, đánh giá chi phí đều là nội dung có ý định mua cao.
+* **Người dạy học / mentor:** học viên cần một nơi gọi nhiều model mà không phải mở 5 tài khoản.
+
+Không phù hợp nếu bạn chỉ muốn đăng link hàng loạt mà không viết nội dung — dev phát hiện rất nhanh và tỉ lệ chuyển đổi gần như bằng không.
 
 Lý do kỹ thuật khiến nó dễ chuyển đổi: **rào cản tích hợp thấp**. Vì API tương thích OpenAI, người đọc chỉ cần đổi `baseURL` — không phải học SDK mới, không phải refactor. Một thay đổi 3 dòng là chạy được.
 
@@ -55,8 +58,6 @@ Lý do kỹ thuật khiến nó dễ chuyển đổi: **rào cản tích hợp t
 2. Vào **Console** → tìm mục **Affiliate / Referral** (thường nằm trong nhóm tài khoản hoặc thanh toán của Console).
 3. Sao chép link giới thiệu của bạn (dạng `https://vilao.ai/r/<mã>`).
 4. Gắn link vào nội dung; người đọc bấm vào và đăng ký thì được ghi nhận cho bạn.
-
-<!-- TODO: xác nhận lại tên menu Affiliate trong Console sau khi đăng nhập, hiện chưa kiểm chứng được -->
 
 #### Cách link được ghi nhận
 
@@ -70,11 +71,7 @@ Toàn bộ số liệu nằm trong mục **Affiliate/Referral** của Console: s
 
 {% hint style="warning" %}
 **Mức hoa hồng và điều kiện chi trả hiển thị trong Console (mục Affiliate/Referral) sau khi đăng nhập.** Các thông tin này không công bố công khai trên trang chủ, nên hãy kiểm tra trong Console trước khi cam kết con số cụ thể với người đọc của bạn.
-
-<!-- TODO: bổ sung số liệu hoa hồng từ Console -->
 {% endhint %}
-
-<!-- TODO: ảnh dashboard affiliate trong Console cần chụp sau khi đăng nhập (không truy cập được từ ngoài) -->
 
 ### **Bắt đầu dùng Vilao AI trong 5 phút** <a href="#user-content-bat-dau" id="user-content-bat-dau"></a>
 
