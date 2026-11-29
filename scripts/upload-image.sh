@@ -3,7 +3,7 @@
 # upload-image.sh — Upload ảnh mới lên repo nqdev-storage/s3-001 và trả raw URL để chèn vào book.
 #
 # Ví dụ:
-#   scripts/upload-image.sh ./screenshot.png --article cong-nghe/devsecops/docker/README.md
+#   scripts/upload-image.sh ./screenshot.png --article cong-nghe/container-and-infra/docker/README.md
 #   scripts/upload-image.sh a.png b.png --article cong-nghe/foo/bar.md --width 563
 #   scripts/upload-image.sh ./img.png --book cong-nghe --subdir infra/acme --slug acme-serial3
 #
