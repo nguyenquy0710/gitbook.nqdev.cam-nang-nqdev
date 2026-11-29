@@ -14,6 +14,7 @@ Mục này gom các nội dung về **tiếp thị liên kết (affiliate market
 
 * [eSMS.vn: Giải pháp SMS Marketing hiệu quả cùng các chương trình ưu đãi hấp dẫn](esms.vn-giai-phap-sms-marketing-hieu-qua-cung-cac-chuong-trinh-uu-dai-hap-dan.md)
 * [Kira AI: Nền tảng API AI toàn diện cho lập trình viên và doanh nghiệp](kiraai.vn-nen-tang-api-ai-toan-dien-cho-lap-trinh-vien.md)
+* [Vilao AI: Chương trình Affiliate và cách kiếm tiền cùng API AI đa mô hình](vilao-ai-affiliate-kiem-tien-api-ai.md)
 
 {% hint style="info" %}
 Khi đặt liên kết affiliate trong bài viết, luôn nêu rõ đây là link tiếp thị để người đọc chủ động quyết định.
