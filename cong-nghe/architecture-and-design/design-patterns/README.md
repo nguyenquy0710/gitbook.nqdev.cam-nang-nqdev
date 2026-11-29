@@ -4,7 +4,7 @@ description: >-
   thiết kế phần mềm trong lập trình hướng đối tượng OOP.
 ---
 
-# Design Patterns là gì?
+# Design Patterns
 
 ### I. Định nghĩa <a href="#i-dinh-nghia-0" id="i-dinh-nghia-0"></a>
 

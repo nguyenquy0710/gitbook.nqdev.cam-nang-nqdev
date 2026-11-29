@@ -1,7 +1,6 @@
 ---
 description: >-
-  WinDbg là một trình gỡ lỗi có thể được sử dụng để phân tích các kết xuất lỗi,
-  gỡ lỗi mã chế độ nhân và chế độ người dùng trực tiếp, đồng thời kiểm tra các
+  WinDbg: debugger phân tích crash dump, gỡ lỗi kernel và user mode, kiểm tra
   thanh ghi và bộ nhớ CPU.
 ---
 

@@ -1,9 +1,8 @@
 ---
 description: >-
-  Lập trình .NET với C#: Hướng dẫn chi tiết, ví dụ minh họa về phát triển ứng
-  dụng web, desktop, di động với C#. Nâng cao kỹ năng lập trình với các công
-  nghệ như ASP.NET, Entity Framework, Blazor.
+  Lập trình .NET với C#: ASP.NET, Entity Framework, Blazor — hướng dẫn kèm ví dụ
+  cho web, desktop và di động.
 ---
 
-# dotNET CSharp
+# dotNET
 

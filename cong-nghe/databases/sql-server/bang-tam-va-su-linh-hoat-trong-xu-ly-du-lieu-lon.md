@@ -1,8 +1,7 @@
 ---
 description: >-
-  Bảng tạm (temporary table) là một loại bảng tạm thời được sử dụng trong cơ sở
-  dữ liệu để lưu trữ tạm thời các dữ liệu trong quá trình xử lý truy vấn. Sử
-  dụng bảng tạm trong xử lý dữ liệu lớn có nhiều
+  Bảng tạm trong SQL Server: cách dùng để xử lý dữ liệu lớn, giảm tải truy vấn
+  và tránh khoá bảng.
 ---
 
 # Bảng tạm và sự linh hoạt trong xử lý dữ liệu lớn

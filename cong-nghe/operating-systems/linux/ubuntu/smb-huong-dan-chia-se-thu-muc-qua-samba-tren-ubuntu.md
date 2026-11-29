@@ -1,8 +1,7 @@
 ---
 description: >-
-  SMB (Server Message Block) – còn được biết đến với tên gọi CIFS (Common
-  Internet File System) – là giao thức chia sẻ file và máy in phổ biến nhất
-  trong môi trường Windows.
+  Chia sẻ thư mục qua SMB/Samba trên Ubuntu: cài đặt, cấu hình, phân quyền và xử
+  lý lỗi kết nối.
 ---
 
 # Hướng dẫn chia sẻ thư mục qua SMB (Samba) trên Ubuntu

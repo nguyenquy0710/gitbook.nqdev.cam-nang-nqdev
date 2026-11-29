@@ -1,8 +1,7 @@
 ---
 description: >-
-  SQL Server Basics là cơ bản về hệ thống quản trị cơ sở dữ liệu do Microsoft
-  phát triển, cung cấp các công cụ quản lý cơ sở dữ liệu, tối ưu hiệu suất, phân
-  tích dữ liệu và bảo mật.
+  SQL Server Basics: công cụ quản lý cơ sở dữ liệu, tối ưu hiệu suất, phân tích
+  dữ liệu và bảo mật.
 ---
 
 # SQL Server Basics

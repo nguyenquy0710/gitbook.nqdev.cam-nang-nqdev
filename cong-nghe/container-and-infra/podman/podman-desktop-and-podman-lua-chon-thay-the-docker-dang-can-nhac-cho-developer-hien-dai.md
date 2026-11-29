@@ -1,8 +1,7 @@
 ---
 description: >-
-  Trong bối cảnh hệ sinh thái container ngày càng phát triển, việc tìm kiếm một
-  giải pháp vừa mạnh mẽ, vừa linh hoạt và tối ưu chi phí là điều mà bất kỳ
-  developer nào cũng quan tâm.
+  Podman Desktop và Podman: lựa chọn thay thế Docker — rootless, bảo mật hơn,
+  phù hợp developer hiện đại.
 ---
 
 # Podman Desktop & Podman: Lựa chọn thay thế Docker đáng cân nhắc cho Developer hiện đại

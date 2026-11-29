@@ -1,8 +1,7 @@
 ---
 description: >-
-  GitNexus là zero-server code intelligence engine biến codebase thành knowledge
-  graph với 16+ MCP tools, chạy hoàn toàn trong trình duyệt hoặc CLI. Mã nguồn
-  mở 44.5k sao GitHub.
+  GitNexus: zero-server code intelligence engine, biến codebase thành knowledge
+  graph với 16+ MCP tools.
 ---
 
 # GitNexus: zero-server code intelligence engine với 16+ MCP tools

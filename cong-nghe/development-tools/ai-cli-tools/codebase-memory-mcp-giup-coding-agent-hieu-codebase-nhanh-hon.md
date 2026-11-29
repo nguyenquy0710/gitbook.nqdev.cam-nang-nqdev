@@ -1,8 +1,7 @@
 ---
 description: >-
-  codebase-memory-mcp là MCP server biến codebase thành knowledge graph, giúp AI
-  coding agent hiểu cấu trúc code với tốc độ gần như tức thời và tiết kiệm đến
-  99% token.
+  codebase-memory-mcp: MCP server biến codebase thành knowledge graph, giúp AI
+  agent hiểu code và tiết kiệm token.
 ---
 
 # codebase-memory-mcp: giúp coding agent hiểu codebase nhanh hơn ⚡

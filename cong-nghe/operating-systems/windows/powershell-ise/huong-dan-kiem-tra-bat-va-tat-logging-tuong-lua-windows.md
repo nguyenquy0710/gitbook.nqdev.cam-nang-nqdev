@@ -1,8 +1,7 @@
 ---
 description: >-
-  Trong quá trình vận hành hệ thống hoặc debug kết nối (SSH, HTTP, database…),
-  việc bị chặn bởi Windows Firewall là tình huống rất phổ biến nhưng lại khó
-  phát hiện nếu không có log.
+  Bật, tắt và kiểm tra logging Windows Firewall để chẩn đoán sự cố kết nối SSH,
+  HTTP hay database.
 ---
 
 # Hướng dẫn kiểm tra, bật và tắt logging tường lửa Windows

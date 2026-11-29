@@ -1,2 +1,2 @@
-# Giới thiệu
+# Tin tức
 

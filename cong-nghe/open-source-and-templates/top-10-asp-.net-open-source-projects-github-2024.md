@@ -1,8 +1,7 @@
 ---
 description: >-
-  Bạn đang tìm kiếm ý tưởng cho các dự án .NET sắp tới? Vậy thì hãy dừng việc
-  tìm kiếm của bạn tại đây. Bộ sưu tập này sẽ cung cấp cho bạn các Dự án Mã
-  nguồn Mở Asp.NET Core hay nhất từ GitHub.
+  Top 10 dự án ASP.NET Core mã nguồn mở nổi bật trên GitHub — gợi ý ý tưởng và
+  nền tảng cho dự án .NET.
 ---
 
 # Top 10 ASP .NET Open Source Projects GitHub 2024

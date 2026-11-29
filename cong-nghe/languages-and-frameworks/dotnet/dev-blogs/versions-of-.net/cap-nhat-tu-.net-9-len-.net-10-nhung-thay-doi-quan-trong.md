@@ -1,8 +1,7 @@
 ---
 description: >-
-  .NET 10 Preview 1 cải thiện hiệu suất, hỗ trợ AVX10.2, nâng cấp OpenAPI 3.1,
-  tối ưu Entity Framework Core và Blazor. Những thay đổi này giúp lập trình viên
-  có trải nghiệm tốt hơn và hiệu suất cao hơn.
+  .NET 10 Preview 1: hiệu suất tốt hơn, hỗ trợ AVX10.2, OpenAPI 3.1, tối ưu
+  Entity Framework Core và Blazor.
 ---
 
 # Cập nhật từ .NET 9 lên .NET 10: Những thay đổi quan trọng

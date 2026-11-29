@@ -1,8 +1,7 @@
 ---
 description: >-
-  ETL (Extract, Transform, Load) là quá trình trích xuất, chuyển đổi và tải dữ
-  liệu giữa các hệ thống, đóng vai trò quan trọng trong việc quản lý dữ liệu
-  doanh nghiệp.
+  ETL (Extract, Transform, Load): quy trình trích xuất, chuyển đổi và tải dữ
+  liệu giữa các hệ thống.
 ---
 
 # Công cụ ETL Tools List & Software

@@ -1,8 +1,7 @@
 ---
 description: >-
-  CQRS (Command Query Responsibility Segregation) là một mẫu kiến trúc giúp tách
-  biệt cách đọc và ghi dữ liệu bằng cách sử dụng hai mô hình riêng biệt cho các
-  hoạt động này.
+  CQRS và MediatR trong .NET Core: tách biệt đọc và ghi dữ liệu, cách triển khai
+  và lưu ý khi áp dụng.
 ---
 
 # CQRS and MediatR trong .NET Core

@@ -1,8 +1,7 @@
 ---
 description: >-
-  .NET 10 mang đến nhiều cải tiến từ .NET 9 như hỗ trợ AVX10.2, nâng cấp OpenAPI
-  3.1, tối ưu Entity Framework Core, Blazor và C# 14. Cập nhật đầy đủ tại
-  Versions of .NET. 🚀
+  .NET 10 so với .NET 9: AVX10.2, OpenAPI 3.1, Entity Framework Core, Blazor, C#
+  14 và các thay đổi đáng chú ý.
 ---
 
 # Versions of .NET

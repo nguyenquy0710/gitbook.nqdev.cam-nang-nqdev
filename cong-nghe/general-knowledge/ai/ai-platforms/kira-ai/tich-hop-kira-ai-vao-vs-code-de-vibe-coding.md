@@ -175,7 +175,7 @@ Tích hợp Kira AI vào VS Code qua GitHub Copilot Chat là cách nhanh nhất 
 
 **Tài liệu tham khảo:**
 
-* [Kira AI — Cổng kết nối API AI đa mô hình, tích hợp trong 5 phút](general-knowledge/ai/ai-platforms/kira-ai-cong-ket-noi-api-ai-da-mo-hinh-tich-hop-trong-5-phut.md)
+* [Kira AI — Cổng kết nối API AI đa mô hình, tích hợp trong 5 phút](kira-ai-cong-ket-noi-api-ai-da-mo-hinh-tich-hop-trong-5-phut.md)
 * [Kira AI Documents](https://kiraai.vn/documents)
 * [GitHub Copilot Chat Custom Models](https://code.visualstudio.com/docs/copilot/chat/github-copilot-chat)
 * [Kira AI Chat](https://kiraai.vn/chat)
