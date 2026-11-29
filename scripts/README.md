@@ -16,7 +16,7 @@ Tự động upload ảnh mới lên repo `nqdev-storage/s3-001` và trả raw U
 ```bash
 # Một ảnh, suy ra book/subdir/slug từ đường dẫn bài
 scripts/upload-image.sh ./screenshot.png \
-  --article cong-nghe/devsecops/docker/README.md
+  --article cong-nghe/container-and-infra/docker/README.md
 
 # Nhiều ảnh trong một lần chạy (tự đánh số -001, -002)
 scripts/upload-image.sh a.png b.png \
