@@ -1,3 +1,9 @@
+---
+description: >-
+  Cấu hình Swagger trong Next.js: sinh tài liệu API tự động và giao diện thử
+  nghiệm endpoint ngay trong dự án.
+---
+
 # Hướng dẫn cấu hình Swagger trong NextJS
 
 Swagger là một công cụ mạnh mẽ giúp tự động tạo tài liệu API và cung cấp giao diện thử nghiệm API một cách trực quan. Trong bài viết này, chúng ta sẽ tìm hiểu cách cấu hình Swagger trong Next.js để hiển thị tài liệu API cho ứng dụng của bạn.

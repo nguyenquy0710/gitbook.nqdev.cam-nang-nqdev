@@ -1,3 +1,9 @@
+---
+description: >-
+  Dùng module GeoIP2 trên NGINX Alpine: cài đặt, cấu hình database MaxMind và
+  ứng dụng để chặn hoặc định tuyến theo vùng.
+---
+
 # NGINX: Hướng dẫn chi tiết sử dụng GeoIP2 trên Alpine
 
 **GeoIP2** là một module mạnh mẽ trong NGINX, cho phép bạn xác định vị trí địa lý của người dùng dựa trên địa chỉ IP. Từ đó, bạn có thể tùy chỉnh trải nghiệm người dùng, thực hiện các chính sách bảo mật, hoặc tối ưu hóa phân phối nội dung.

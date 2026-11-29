@@ -1,3 +1,10 @@
+---
+description: >-
+  NGINX: Hướng Dẫn Sử Dụng Dynamic Modules: Dynamic Modules cho phép bạn thêm
+  các module vào NGINX mà không cần phải biên dịch lại toàn bộ phần mềm. Tính
+  năng.
+---
+
 # NGINX: Hướng Dẫn Sử Dụng Dynamic Modules
 
 **Dynamic Modules** cho phép bạn thêm các module vào NGINX mà không cần phải biên dịch lại toàn bộ phần mềm. Tính năng này giúp NGINX linh hoạt hơn, dễ dàng mở rộng với các chức năng bổ sung chỉ khi cần thiết.

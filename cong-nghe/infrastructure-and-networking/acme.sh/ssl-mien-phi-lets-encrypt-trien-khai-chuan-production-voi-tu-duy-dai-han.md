@@ -1,3 +1,9 @@
+---
+description: >-
+  SSL miễn phí với Let's Encrypt: triển khai chuẩn production, tự động gia hạn
+  và tránh gián đoạn dịch vụ.
+---
+
 # SSL miễn phí Let’s Encrypt: Triển khai chuẩn Production với tư duy dài hạn
 
 Trong kỷ nguyên mà **HTTPS là tiêu chuẩn mặc định**, việc một website hay API còn chạy HTTP hoặc SSL self-signed không chỉ gây mất uy tín, mà còn tiềm ẩn rủi ro bảo mật nghiêm trọng. Tuy nhiên, triển khai SSL **đúng chuẩn production** lại là câu chuyện hoàn toàn khác so với việc “cài cho có”.

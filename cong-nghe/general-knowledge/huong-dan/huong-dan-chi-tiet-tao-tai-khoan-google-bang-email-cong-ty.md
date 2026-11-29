@@ -1,3 +1,9 @@
+---
+description: >-
+  Tạo tài khoản Google bằng email công ty theo chính sách bảo mật nội bộ, từng
+  bước và lưu ý cho quản trị viên.
+---
+
 # Hướng dẫn chi tiết tạo tài khoản Google bằng email công ty
 
 Với mục tiêu nâng cao tính bảo mật và bảo vệ dữ liệu của công ty, Vihat Group đã ban hành quy định mới từ ngày 01/09 về việc **chỉ chia sẻ dữ liệu qua các tài khoản Google có đuôi&#x20;**_**@vihatgroup.com**_. Quy định này giúp đảm bảo tất cả các dữ liệu quan trọng của công ty chỉ được chia sẻ qua tài khoản thuộc hệ thống kiểm soát và bảo mật nội bộ. Dưới đây là hướng dẫn chi tiết cách tạo tài khoản Google bằng email công ty, giúp bạn thiết lập tài khoản nhanh chóng và chính xác nhất.

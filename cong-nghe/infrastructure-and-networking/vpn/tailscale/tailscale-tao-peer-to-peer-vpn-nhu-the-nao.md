@@ -1,3 +1,10 @@
+---
+description: >-
+  Tailscale tạo Peer to Peer VPN như thế nào?: Như các bạn đã biết, mô hình
+  Virtual Private Network (VPN) truyền thống là 1 client kết nối đến 1 server
+  VPN.
+---
+
 # Tailscale tạo Peer to Peer VPN như thế nào?
 
 > VPN từ sau đợt Covid nở rộ rất nhiều, nhu cầu làm việc từ xa cao, mình thấy nhiều đơn vị tổ chức cũng hơi lúng túng trong việc thiết lập nó hiệu quả. Chỗ mình thì setup từ trước rồi nên cũng có gì nhiều để bàn, nhưng đợt đó mình mới biết được 1 dịch vụ P2P VPN khá hay là tailscale, từ đó mình dùng cho các máy chủ cá nhân của mình. Ví dụ như RDP, SSH các máy tính, máy chủ của mình mà không cần Anydesk, không cần IP Public, NAT port gì nữa, khá nhẹ người. Bài viết này mình sẽ tổng hợp những cái gì mình học đường từ 2 bài blog của hãng

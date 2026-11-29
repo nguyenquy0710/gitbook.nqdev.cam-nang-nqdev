@@ -1,3 +1,10 @@
+---
+description: >-
+  Xây dựng ZeroMQ Server trong dotNET 8 với CSharp: ZeroMQ (ØMQ) là một thư viện
+  mã nguồn mở mạnh mẽ để xử lý giao tiếp tin nhắn bất đồng bộ trong các hệ
+  thống.
+---
+
 # Xây dựng ZeroMQ Server trong dotNET 8 với CSharp
 
 [ZeroMQ](./) (ØMQ) là một thư viện mã nguồn mở mạnh mẽ để xử lý giao tiếp tin nhắn bất đồng bộ trong các hệ thống phân tán. Tuy nhiên, ZeroMQ không cung cấp một server mặc định, thay vào đó, bạn có thể sử dụng thư viện **NetMQ** để triển khai một **ZeroMQ server** trong môi trường **.NET 8** với C#.

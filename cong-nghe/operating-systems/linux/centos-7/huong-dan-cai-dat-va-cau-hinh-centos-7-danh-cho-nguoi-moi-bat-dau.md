@@ -1,3 +1,10 @@
+---
+description: >-
+  Hướng dẫn cài đặt và cấu hình Centos 7 dành cho người mới bắt đầu: VPS
+  (Virtual Private Server) là một giải pháp lưu trữ được nhiều cá nhân và doanh
+  nghiệp.
+---
+
 # Hướng dẫn cài đặt và cấu hình Centos 7 dành cho người mới bắt đầu
 
 ## **Giới thiệu**

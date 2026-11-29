@@ -1,5 +1,7 @@
 ---
-description: Nâng cao hiện diện số và dẫn đầu xu hướng AI Search
+description: >-
+  LLM SEO thực chiến: tối ưu nội dung cho ChatGPT, Gemini, Perplexity và cách đo
+  hiệu quả.
 ---
 
 # 🚀 Hướng dẫn chi tiết thực chiến LLM SEO

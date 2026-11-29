@@ -1,3 +1,9 @@
+---
+description: >-
+  RTSP cho camera IP: giao thức streaming, cấu hình, các phương án triển khai và
+  xử lý sự cố kết nối.
+---
+
 # Tổng hợp RTSP 2025 cho camera IP – Streaming nâng cao và hướng dẫn triển khai toàn diện
 
 Trong thế giới camera IP, việc truy xuất luồng trực tiếp không chỉ để xem hình ảnh mà còn phục vụ cho nhiều bài toán chuyên sâu như ghi hình NVR, phân tích AI, xử lý video server-side, hay tích hợp vào các hệ thống IoT. Ở trung tâm của những nhu cầu đó chính là **RTSP**, giao thức streaming phổ biến nhất hiện nay.

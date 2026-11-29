@@ -10,6 +10,7 @@ Mục này gom các bài viết về **dự án mã nguồn mở và bộ templa
 
 ## Nội dung trong mục
 
+* [Top 10 dự án ASP.NET Core mã nguồn mở trên GitHub](top-10-asp-.net-open-source-projects-github-2024.md)
 * [Open Source](open-source/README.md)
   * [shadcn-ui/ui](open-source/shadcn-ui-ui.md)
   * [Kuma UI](open-source/kuma-ui.md)

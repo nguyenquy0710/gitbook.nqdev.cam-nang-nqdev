@@ -1,3 +1,10 @@
+---
+description: >-
+  Hướng dẫn cài đặt WireGuard VPN Server trên VPS CentOS 7 lỗi thời bằng Docker
+  và nâng cấp kernel: WireGuard là một giao thức VPN hiện đại, nhanh, nhẹ và
+  bảo.
+---
+
 # Hướng dẫn cài đặt WireGuard VPN Server trên VPS CentOS 7 lỗi thời bằng Docker và nâng cấp kernel
 
 ## Giới thiệu

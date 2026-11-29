@@ -1,3 +1,10 @@
+---
+description: >-
+  NGINX: Hướng dẫn sử dụng Lua trên Alpine: NGINX với module Lua là một giải
+  pháp mạnh mẽ để mở rộng khả năng của NGINX bằng cách sử dụng ngôn ngữ lập
+  trình.
+---
+
 # NGINX: Hướng dẫn sử dụng Lua trên Alpine
 
 NGINX với module Lua là một giải pháp mạnh mẽ để mở rộng khả năng của NGINX bằng cách sử dụng ngôn ngữ lập trình Lua. Lua thường được dùng để xử lý logic tùy chỉnh, tương tác với backend, hoặc thực hiện các tác vụ xử lý phức tạp ngay trong NGINX.

@@ -1,3 +1,9 @@
+---
+description: >-
+  Cấu hình iptables trên CentOS 7 để mở toàn bộ cổng cho IP private trong mạng
+  nội bộ, kèm cách kiểm tra và gỡ rule.
+---
+
 # Hướng dẫn cấu hình iptables để mở tất cả các cổng cho IP private
 
 Trong bài viết này, chúng ta sẽ tìm hiểu cách sử dụng **iptables** để cấu hình hệ thống mở tất cả các cổng cho một dải địa chỉ IP private (thường là địa chỉ trong mạng nội bộ). Đây là một bước quan trọng khi bạn muốn đảm bảo rằng các thiết bị hoặc máy chủ trong mạng nội bộ của mình có thể truy cập vào tất cả các cổng của hệ thống mà không gặp phải bất kỳ sự hạn chế nào từ tường lửa.

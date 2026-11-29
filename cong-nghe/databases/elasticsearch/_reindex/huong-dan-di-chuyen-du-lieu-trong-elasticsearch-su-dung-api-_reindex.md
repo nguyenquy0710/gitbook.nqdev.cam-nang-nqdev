@@ -1,3 +1,9 @@
+---
+description: >-
+  Di chuyển dữ liệu giữa các index trong Elasticsearch bằng API _reindex: cấu
+  hình, theo dõi tiến trình và xử lý lỗi.
+---
+
 # Hướng dẫn di chuyển dữ liệu trong Elasticsearch sử dụng API \_reindex
 
 Elasticsearch là một công cụ mạnh mẽ để lưu trữ và truy vấn dữ liệu lớn. Tuy nhiên, khi bạn cần di chuyển dữ liệu giữa các index trong Elasticsearch, có một số bước cần phải thực hiện. Một trong những trường hợp phổ biến là khi bạn muốn sao chép hoặc di chuyển các tài liệu từ một index cũ sang một index mới, nhưng chỉ với những dữ liệu thỏa mãn điều kiện nhất định (chẳng hạn như dữ liệu có ngày nhỏ hơn một mốc thời gian nhất định). Trong bài viết này, chúng tôi sẽ hướng dẫn bạn cách di chuyển dữ liệu từ một index Elasticsearch sang index khác với điều kiện ngày nhỏ hơn 1/1/2021 sử dụng **API \_reindex**.

@@ -1,3 +1,9 @@
+---
+description: >-
+  SQL Server: Cách khởi động SQLServer bỏ qua Database bị lỗi: Khi một database
+  trong SQL Server bị lỗi, nó có thể ngăn toàn bộ instance khởi động thành công.
+---
+
 # SQL Server: Cách khởi động SQLServer bỏ qua Database bị lỗi
 
 Khi một database trong SQL Server bị lỗi, nó có thể ngăn toàn bộ instance khởi động thành công. Bài viết này sẽ hướng dẫn bạn các phương pháp khởi động SQL Server mà không load các database bị lỗi.

@@ -1,5 +1,7 @@
 ---
-description: 'Nguồn: viblo.asia'
+description: >-
+  Tối ưu code C# và hiệu năng: kiểm tra null, giảm nesting if-else, xử lý ngoại
+  lệ và các mẹo viết code dễ đọc.
 ---
 
 # Optimize - Một số cách tối ưu code và performance CSharp

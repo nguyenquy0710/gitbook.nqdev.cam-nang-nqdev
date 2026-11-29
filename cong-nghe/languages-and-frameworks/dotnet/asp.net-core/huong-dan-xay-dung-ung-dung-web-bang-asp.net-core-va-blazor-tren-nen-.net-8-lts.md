@@ -1,3 +1,10 @@
+---
+description: >-
+  Hướng dẫn xây dựng ứng dụng web bằng ASP.NET Core và Blazor trên nền .NET 8
+  LTS: .NET 8 được công bố vào tháng 11 năm 2023 và là phiên bản Long‑Term
+  Support.
+---
+
 # Hướng dẫn xây dựng ứng dụng web bằng ASP.NET Core và Blazor trên nền .NET 8 LTS
 
 ## Tại sao chọn .NET 8 LTS?

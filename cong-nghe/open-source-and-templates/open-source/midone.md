@@ -1,5 +1,7 @@
 ---
-description: adminlte.io nói gì về tailwind-css-admin-and-dashboard-templates
+description: >-
+  Midone: template admin Tailwind CSS sạch sẽ, hiện đại, nhiều bố cục và thành
+  phần dùng sẵn.
 ---
 
 # Midone

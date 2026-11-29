@@ -1,3 +1,9 @@
+---
+description: >-
+  Tập lệnh SQL Server liệt kê mọi giá trị DEFAULT trên các cột, kèm truy vấn hệ
+  thống và cách đọc kết quả.
+---
+
 # SQL Server: Tập lệnh để tìm tất cả các giá trị Mặc định với Cột
 
 Trong bài đăng này, tôi đang chia sẻ một tập lệnh để tìm tất cả các giá trị mặc định của các cột trong SQL Server.\

@@ -1,5 +1,7 @@
 ---
-description: docker pull nqdev/postgres-pgagent:latest
+description: >-
+  Image nqdev/postgres-pgagent: PostgreSQL kèm pgAgent và HTTP extension để lên
+  lịch job ngay trong database.
 ---
 
 # nqdev/postgres-pgagent

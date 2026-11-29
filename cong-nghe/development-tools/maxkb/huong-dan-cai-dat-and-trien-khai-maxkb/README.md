@@ -18,6 +18,10 @@ Trong bài viết này của **Cẩm nang NQDEV**, chúng ta sẽ cùng tìm hi�
 
 ***
 
+## Nội dung trong mục
+
+* [Cài đặt MaxKB bằng Docker](cai-dat-maxkb-bang-docker.md)
+
 ## 🧠 MaxKB là gì?
 
 **MaxKB (Max Knowledge Base)** là một nền tảng mã nguồn mở giúp xây dựng **AI Assistant dựa trên dữ liệu riêng (Private Knowledge AI)**.

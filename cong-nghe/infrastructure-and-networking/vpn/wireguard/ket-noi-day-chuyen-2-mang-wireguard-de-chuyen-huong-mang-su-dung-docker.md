@@ -1,3 +1,10 @@
+---
+description: >-
+  Kết nối dây chuyền 2 mạng Wireguard để chuyển hướng mạng sử dụng Docker: Mới
+  đây, mình nhận được 1 yêu cầu hướng dẫn cách cấu hình kết nối dây chuyền 2
+  mạng.
+---
+
 # Kết nối dây chuyền 2 mạng Wireguard để chuyển hướng mạng sử dụng Docker
 
 <figure><img src="https://thuanbui.me/wp-content/uploads/2023/07/wireguard-chain-connection-docker-1200x675.png" alt=""><figcaption></figcaption></figure>

@@ -1,3 +1,9 @@
+---
+description: >-
+  AI SEO 2025: Cuộc cách mạng trong chiến lược Nội dung & Tìm kiếm: Trong hơn
+  một thập kỷ, SEO truyền thống với trọng tâm là từ khóa, backlink và on-page.
+---
+
 # AI SEO 2025: Cuộc cách mạng trong chiến lược Nội dung & Tìm kiếm
 
 Trong hơn một thập kỷ, SEO truyền thống với trọng tâm là từ khóa, backlink và on-page optimization đã giữ vị trí trung tâm trong chiến lược tiếp thị nội dung. Tuy nhiên, năm 2025 đánh dấu sự chuyển đổi lớn: **AI không chỉ hỗ trợ người dùng tìm kiếm, mà còn trực tiếp tạo câu trả lời và thay thế một phần nội dung của website.** Điều này đòi hỏi cách tiếp cận SEO mới – chính xác, ngắn gọn, tối ưu cho các mô hình ngôn ngữ lớn (LLMs).

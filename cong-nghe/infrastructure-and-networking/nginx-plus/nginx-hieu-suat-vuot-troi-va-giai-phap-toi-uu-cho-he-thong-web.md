@@ -1,3 +1,9 @@
+---
+description: >-
+  NGINX: vì sao nhanh hơn web server truyền thống, kiến trúc hướng sự kiện và
+  các cách tối ưu cho hệ thống web.
+---
+
 # NGINX: Hiệu suất vượt trội và giải pháp tối ưu cho hệ thống web
 
 Khi nhắc đến các công nghệ máy chủ web hiện đại, **NGINX** luôn được đánh giá là một trong những lựa chọn hàng đầu. Từ một dự án mã nguồn mở, NGINX đã phát triển vượt bậc để trở thành một trong những giải pháp phổ biến nhất cho việc xử lý lưu lượng truy cập lớn và cung cấp các dịch vụ web hiệu quả.

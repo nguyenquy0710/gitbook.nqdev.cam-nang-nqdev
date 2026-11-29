@@ -1,3 +1,9 @@
+---
+description: >-
+  Skyvern và tương lai browser automation: vì sao điều khiển trình duyệt bằng
+  LLM thay đổi cách xây dựng bot tự động.
+---
+
 # Skyvern và tương lai của Browser Automation
 
 ## Skyvern và tương lai của Browser Automation

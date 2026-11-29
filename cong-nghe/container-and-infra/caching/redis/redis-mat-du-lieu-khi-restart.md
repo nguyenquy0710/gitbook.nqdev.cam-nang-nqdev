@@ -1,5 +1,7 @@
 ---
-description: 'Nguồn: devopsvn.tech'
+description: >-
+  Redis mất dữ liệu khi restart: cấu hình RDB snapshot và AOF để dữ liệu không
+  biến mất sau khi khởi động lại.
 ---
 
 # Redis mất dữ liệu khi restart

@@ -1,3 +1,10 @@
+---
+description: >-
+  Hướng dẫn NextJS cho người mới bắt đầu: Next.js là một framework mạnh mẽ dựa
+  trên React, giúp bạn xây dựng các ứng dụng web hiện đại với khả năng tối ưu
+  hóa.
+---
+
 # Hướng dẫn NextJS cho người mới bắt đầu
 
 Next.js là một framework mạnh mẽ dựa trên React, giúp bạn xây dựng các ứng dụng web hiện đại với khả năng tối ưu hóa SEO, hiệu năng cao và các tính năng tích hợp sẵn như Server-Side Rendering (SSR), Static Site Generation (SSG), và API Routes.

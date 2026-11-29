@@ -1,6 +1,7 @@
 ---
 description: >-
-  https://learn.microsoft.com/en-us/sql/t-sql/database-console-commands/dbcc-shrinkdatabase-transact-sql?view=sql-server-ver16
+  DBCC SHRINKDATABASE: thu nhỏ toàn bộ database, giải phóng dung lượng và các
+  lưu ý về phân mảnh chỉ mục.
 ---
 
 # DBCC SHRINKDATABASE

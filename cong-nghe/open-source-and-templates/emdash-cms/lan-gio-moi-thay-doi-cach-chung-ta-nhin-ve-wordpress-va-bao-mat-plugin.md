@@ -1,3 +1,9 @@
+---
+description: >-
+  EmDash và bài học bảo mật plugin WordPress: vì sao mô hình edge làm thay đổi
+  cách đánh giá rủi ro CMS.
+---
+
 # Làn gió mới thay đổi cách chúng ta nhìn về WordPress và bảo mật plugin
 
 Trong thế giới CMS, **WordPress** gần như là “tượng đài” với hệ sinh thái plugin khổng lồ. Nhưng đi cùng với sự linh hoạt đó là một vấn đề cố hữu: **bảo mật plugin**.

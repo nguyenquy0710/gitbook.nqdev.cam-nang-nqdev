@@ -1,5 +1,7 @@
 ---
-description: Docker - Beginners | Intermediate | Advanced
+description: >-
+  Lab #3: dùng lệnh COPY trong Dockerfile để chép file vào image và so sánh với
+  ADD.
 ---
 
 # Lab #3: Tạo ảnh với lệnh COPY

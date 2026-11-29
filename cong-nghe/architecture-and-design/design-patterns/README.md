@@ -6,6 +6,11 @@ description: >-
 
 # Design Patterns
 
+## Nội dung trong mục
+
+* [CQRS Pattern](cqrs-pattern/README.md)
+* [Microservices](microservices/README.md)
+
 ### I. Định nghĩa <a href="#i-dinh-nghia-0" id="i-dinh-nghia-0"></a>
 
 * Design pattern là các giải pháp tổng thể đã được tối ưu hóa, được tái sử dụng cho các vấn đề phổ biến trong thiết kế phần mềm mà chúng ta thường gặp phải hàng ngày.

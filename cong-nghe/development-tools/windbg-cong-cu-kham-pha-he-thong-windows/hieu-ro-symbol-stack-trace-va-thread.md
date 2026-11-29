@@ -1,3 +1,9 @@
+---
+description: >-
+  Ba khái niệm nền của WinDbg: symbol, stack trace và thread — cách đọc và vì
+  sao chúng quyết định kết quả phân tích dump.
+---
+
 # Hiểu rõ Symbol, Stack Trace và Thread
 
 Trong mọi phiên debug bằng WinDbg, có ba khái niệm luôn xuất hiện ngay từ những phút đầu tiên: **symbol**, **stack trace**, và **thread**.\

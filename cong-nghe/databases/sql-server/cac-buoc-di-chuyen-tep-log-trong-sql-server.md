@@ -1,3 +1,9 @@
+---
+description: >-
+  Các bước di chuyển tệp log trong SQL Server: Để di chuyển tệp log của cơ sở dữ
+  liệu trong SQL Server từ thư mục này sang thư mục khác, bạn sẽ cần thực hiện.
+---
+
 # Các bước di chuyển tệp log trong SQL Server
 
 Để di chuyển tệp **log** của cơ sở dữ liệu trong SQL Server từ thư mục này sang thư mục khác, bạn sẽ cần thực hiện một số bước cẩn thận. Dưới đây là hướng dẫn chi tiết từng bước để thay đổi vị trí lưu trữ tệp log (`.ldf`) của cơ sở dữ liệu trong SQL Server.

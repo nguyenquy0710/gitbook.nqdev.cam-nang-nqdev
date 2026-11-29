@@ -6,3 +6,9 @@ description: >-
 
 # Ansible
 
+**Ansible** mô tả trạng thái mong muốn của server bằng YAML và thực thi qua SSH — không cần cài agent trên máy đích.
+
+## Nội dung trong mục
+
+* [Ansible: Giới thiệu](ansible-gioi-thieu.md)
+* [Hướng dẫn chi tiết cài đặt Ansible](huong-dan-chi-tiet-cai-dat-ansible.md)

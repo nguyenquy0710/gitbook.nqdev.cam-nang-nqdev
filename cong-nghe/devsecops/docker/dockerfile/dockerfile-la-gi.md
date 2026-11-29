@@ -1,5 +1,7 @@
 ---
-description: Docker - Beginners | Intermediate | Advanced
+description: >-
+  Dockerfile là gì: cấu trúc file, thứ tự thực thi các lệnh và cách build image
+  từ image cơ sở.
 ---
 
 # Dockerfile là gì?

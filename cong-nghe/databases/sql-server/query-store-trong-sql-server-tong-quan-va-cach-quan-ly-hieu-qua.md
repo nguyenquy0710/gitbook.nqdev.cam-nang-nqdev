@@ -1,3 +1,9 @@
+---
+description: >-
+  Query Store trong SQL Server - Tổng Quan và Cách Quản Lý Hiệu Quả: Query Store
+  là một tính năng quan trọng trong SQL Server (bắt đầu từ phiên bản SQL Server.
+---
+
 # Query Store trong SQL Server - Tổng Quan và Cách Quản Lý Hiệu Quả
 
 ## **1. Giới thiệu về Query Store**

@@ -1,3 +1,9 @@
+---
+description: >-
+  Developer Roadmaps trên roadmap.sh: cách đọc sơ đồ kỹ năng, chọn nhánh phù hợp
+  và dùng làm lộ trình tự học.
+---
+
 # Developer Roadmaps: Mô tả chi tiết
 
 Trang **Developer Roadmaps** ([https://roadmap.sh/](https://roadmap.sh/)) cung cấp một tập hợp các lộ trình học tập và phát triển kỹ năng dành cho các lập trình viên và kỹ sư phần mềm. Các lộ trình này được thiết kế để định hướng cho các cá nhân từ người mới bắt đầu cho đến chuyên gia trong lĩnh vực công nghệ thông tin, dựa trên kinh nghiệm thực tiễn và yêu cầu thực tế của ngành công nghiệp.

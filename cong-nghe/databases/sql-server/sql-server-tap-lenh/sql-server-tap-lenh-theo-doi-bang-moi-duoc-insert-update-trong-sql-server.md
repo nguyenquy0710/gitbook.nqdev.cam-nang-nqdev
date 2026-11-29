@@ -1,3 +1,9 @@
+---
+description: >-
+  Theo dõi bảng mới được insert hoặc update trong SQL Server bằng trigger,
+  change tracking hoặc temporal table.
+---
+
 # SQL Server: Tập lệnh theo dõi bảng mới được Insert, Update trong SQL Server
 
 Khi làm việc với cơ sở dữ liệu SQL Server, việc theo dõi các bảng mới được cập nhật hoặc thêm dữ liệu là rất quan trọng để kiểm soát thay đổi và khắc phục sự cố. Dưới đây là các phương pháp hiệu quả để xác định bảng nào mới được insert hoặc update.

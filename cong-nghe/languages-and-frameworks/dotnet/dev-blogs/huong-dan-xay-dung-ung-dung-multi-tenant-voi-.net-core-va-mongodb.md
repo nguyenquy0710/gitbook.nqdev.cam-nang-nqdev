@@ -1,3 +1,9 @@
+---
+description: >-
+  Hướng dẫn xây dựng ứng dụng multi-tenant với .NET Core và MongoDB: Multi-
+  tenancy là kiến trúc trong đó một ứng dụng duy nhất phục vụ nhiều khách hàng.
+---
+
 # Hướng dẫn xây dựng ứng dụng multi-tenant với .NET Core và MongoDB
 
 ## **1. Tổng quan về multi-tenancy**

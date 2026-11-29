@@ -1,3 +1,9 @@
+---
+description: >-
+  Hướng dẫn WinDbg: Debug Deadlock & High CPU qua Memory Dump: Không phải sự cố
+  production nào cũng kết thúc bằng một crash rõ ràng. Ngược lại, những vấn đề.
+---
+
 # Hướng dẫn WinDbg: Debug Deadlock & High CPU qua Memory Dump
 
 Không phải sự cố production nào cũng kết thúc bằng một crash rõ ràng. Ngược lại, những vấn đề **khó chịu nhất** thường là:
