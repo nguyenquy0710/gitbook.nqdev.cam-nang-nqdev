@@ -74,4 +74,4 @@ Specify which files and directories are task artifacts and should be cached:
 
 ---
 
-[View full sitemap](/sitemap.md)
+[View full sitemap](https://turborepo.com/docs/reference/file-glob-specification)

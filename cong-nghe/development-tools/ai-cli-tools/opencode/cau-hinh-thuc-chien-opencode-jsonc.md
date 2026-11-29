@@ -4,7 +4,7 @@ description: >-
   chi phí — kèm giải thích từng phần, lưu ý bảo mật và tinh chỉnh.
 ---
 
-# Cấu hình thực chiến `opencode.jsonc`: mẫu đã test ổn định
+# Cấu hình thực chiến `opencode.jsonc`
 
 Chia sẻ mẫu `opencode.jsonc` đang dùng thực tế, cân bằng giữa **năng suất**, **an toàn** và **chi phí**. Mẫu này không phải "cấu hình chuẩn" — nó là điểm khởi đầu đã chạy ổn, bạn nên điều chỉnh theo dự án và team của mình.
 

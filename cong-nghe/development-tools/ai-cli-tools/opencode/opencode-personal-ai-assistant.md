@@ -1308,23 +1308,23 @@ Nếu bạn mới bắt đầu, thứ tự học hợp lý là:
 ## Bài viết liên quan
 
 {% content-ref url="../so-sanh-opencode-va-claude-code-nen-chon-ai-coding-agent-nao.md" %}
-[So sánh OpenCode và Claude Code: Nên chọn AI Coding Agent nào?](so-sanh-opencode-va-claude-code-nen-chon-ai-coding-agent-nao.md)
+[So sánh OpenCode và Claude Code: Nên chọn AI Coding Agent nào?](../so-sanh-opencode-va-claude-code-nen-chon-ai-coding-agent-nao.md)
 {% endcontent-ref %}
 
 {% content-ref url="../cau-truc-agents-skills-commands-opencode-vs-claude-code-va-cach-chuyen-doi.md" %}
-[Cấu trúc Agents, Skills, Commands: OpenCode vs Claude Code — và cách chuyển đổi](cau-truc-agents-skills-commands-opencode-vs-claude-code-va-cach-chuyen-doi.md)
+[Cấu trúc Agents, Skills, Commands: OpenCode vs Claude Code — và cách chuyển đổi](../cau-truc-agents-skills-commands-opencode-vs-claude-code-va-cach-chuyen-doi.md)
 {% endcontent-ref %}
 
 {% content-ref url="../claude-code/quy-tac-permission-va-bao-mat-claude-code.md" %}
-[Quy tắc Permission và Bảo mật trong Claude Code](claude-code/quy-tac-permission-va-bao-mat-claude-code.md)
+[Quy tắc Permission và Bảo mật trong Claude Code](../claude-code/quy-tac-permission-va-bao-mat-claude-code.md)
 {% endcontent-ref %}
 
 {% content-ref url="../claude-code/claude-md-bo-nho-du-an-va-auto-memory.md" %}
-[CLAUDE.md — Bộ nhớ dự án và Auto Memory](claude-code/claude-md-bo-nho-du-an-va-auto-memory.md)
+[CLAUDE.md — Bộ nhớ dự án và Auto Memory](../claude-code/claude-md-bo-nho-du-an-va-auto-memory.md)
 {% endcontent-ref %}
 
 {% content-ref url="../so-sanh-codegraph-gitnexus-codebase-memory-mcp.md" %}
-[So sánh CodeGraph, GitNexus và codebase-memory-mcp](so-sanh-codegraph-gitnexus-codebase-memory-mcp.md)
+[So sánh CodeGraph, GitNexus và codebase-memory-mcp](../so-sanh-codegraph-gitnexus-codebase-memory-mcp.md)
 {% endcontent-ref %}
 
 ***

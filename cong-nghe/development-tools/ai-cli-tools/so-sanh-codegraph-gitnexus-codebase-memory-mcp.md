@@ -1,8 +1,7 @@
 ---
 description: >-
-  So sánh chi tiết CodeGraph, GitNexus và codebase-memory-mcp — ba MCP server code
-  intelligence giúp AI coding agent hiểu codebase. Bảng so sánh, use cases và
-  cách chọn.
+  So sánh CodeGraph, GitNexus và codebase-memory-mcp: bảng so sánh, use case và
+  cách chọn MCP server.
 ---
 
 # So sánh CodeGraph, GitNexus và codebase-memory-mcp

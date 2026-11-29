@@ -34,4 +34,4 @@ Turborepo's behavior can be modified using system environment variables. These v
 
 ---
 
-[View full sitemap](/sitemap.md)
+[View full sitemap](https://turborepo.com/docs/reference/system-environment-variables)

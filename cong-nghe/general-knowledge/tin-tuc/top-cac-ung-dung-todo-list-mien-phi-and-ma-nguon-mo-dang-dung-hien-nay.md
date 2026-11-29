@@ -1,8 +1,7 @@
 ---
 description: >-
-  Trong bài viết này, Cẩm nang NQDEV sẽ giới thiệu các ứng dụng todo list miễn
-  phí, bao gồm cả phần mềm phổ biến lẫn các lựa chọn open-source chất lượng, phù
-  hợp cho nhiều nhu cầu khác nhau.
+  Tổng hợp ứng dụng todo list miễn phí và mã nguồn mở đáng dùng, phù hợp nhiều
+  nhu cầu quản lý công việc.
 ---
 
 # 📝 Top các ứng dụng todo list miễn phí & mã nguồn mở đáng dùng hiện nay

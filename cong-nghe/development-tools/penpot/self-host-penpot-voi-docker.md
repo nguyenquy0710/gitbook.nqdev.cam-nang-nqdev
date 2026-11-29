@@ -1,6 +1,7 @@
 ---
 description: >-
-  Hướng dẫn chi tiết tự host Penpot — nền tảng thiết kế UI/UX mã nguồn mở thay thế Figma — bằng Docker Compose. Bao gồm cài đặt, cấu hình SMTP/OIDC, backup, upgrade và reverse proxy.
+  Tự host Penpot bằng Docker Compose: cài đặt, cấu hình SMTP/OIDC, backup, nâng
+  cấp và reverse proxy.
 ---
 
 # Self-host Penpot với Docker: Hướng dẫn từ A đến Z

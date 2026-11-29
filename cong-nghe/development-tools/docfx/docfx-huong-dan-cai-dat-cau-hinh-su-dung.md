@@ -1,8 +1,7 @@
 ---
 description: >-
-  DocFX là công cụ mạnh mẽ để tạo tài liệu API và tài liệu website tĩnh từ
-  Markdown. Để tăng hiệu quả, việc sử dụng script batch giúp tự động hóa quá
-  trình build và quản lý tài liệu trở nên dễ dàng hơn.
+  Cài đặt, cấu hình DocFX và dùng script batch để tự động hóa build tài liệu API
+  từ Markdown.
 ---
 
 # DocFX - Hướng dẫn cài đặt, cấu hình sử dụng

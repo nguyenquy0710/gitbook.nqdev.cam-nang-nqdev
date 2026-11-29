@@ -1,8 +1,7 @@
 ---
 description: >-
-  Trong hệ thống quản lý cơ sở dữ liệu, việc đảm bảo tính nhất quán và tính sẵn
-  sàng của dữ liệu là vô cùng quan trọng, đặc biệt đối với các ứng dụng doanh
-  nghiệp.
+  Giới thiệu SQL Server Replication: vai trò, các mô hình và cách đảm bảo tính
+  sẵn sàng của dữ liệu.
 ---
 
 # Giới thiệu SQL Server Replication

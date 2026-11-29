@@ -1,8 +1,7 @@
 ---
 description: >-
-  Đây là một bài viết tương đối dài dòng về useEffect, bạn cần biết và đã đọc
-  qua tài liệu về useEffect trên trang chính thức của React trước, và nếu chỉ
-  thực sự cần biết sử dụng useEffect ra sao
+  Hiểu sâu useEffect trong React: dependency array, cleanup, vòng đời component
+  và các lỗi thường gặp.
 ---
 
 # Tìm hiểu sâu hơn về useEffect từ A-Z

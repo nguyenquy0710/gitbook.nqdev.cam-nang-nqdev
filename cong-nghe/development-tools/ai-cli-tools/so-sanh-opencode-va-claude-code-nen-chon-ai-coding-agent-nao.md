@@ -1,8 +1,7 @@
 ---
 description: >-
-  So sánh chi tiết OpenCode và Claude Code — hai công cụ AI coding agent trong
-  terminal. Phân tích về hiệu năng, chi phí, bảo mật, tính linh hoạt và khi nào
-  nên dùng cái nào.
+  So sánh OpenCode và Claude Code: hiệu năng, chi phí, bảo mật, tính linh hoạt
+  và khi nào nên chọn công cụ nào.
 ---
 
 # So sánh OpenCode và Claude Code: Nên chọn AI Coding Agent nào?

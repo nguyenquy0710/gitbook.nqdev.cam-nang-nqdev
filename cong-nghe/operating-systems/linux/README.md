@@ -1,2 +1,2 @@
-# OS Linux
+# Linux
 

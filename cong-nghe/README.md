@@ -1,8 +1,7 @@
 ---
 description: >-
-  Cẩm nang NQDEV - Nền tảng tri thức chuyên sâu về lập trình, DevOps, Database
-  và kiến trúc hệ thống, được xây dựng bởi Nguyễn Quý DevNet. Hướng dẫn thực
-  chiến cho lập trình viên và kỹ sư công nghệ.
+  Cẩm nang NQDEV: tri thức thực chiến về lập trình, DevOps, database và kiến trúc
+  hệ thống cho lập trình viên và kỹ sư công nghệ.
 cover: >-
   https://github.com/nqdev-storage/s3-001/raw/refs/heads/main/ai-gpt/nqdev-introduction-1990x480.webp
 coverY: 0

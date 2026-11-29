@@ -1,8 +1,7 @@
 ---
 description: >-
-  Để xây dựng một file ClearPath hoàn chỉnh cho team .NET Core, bạn cần định
-  hướng rõ ràng các mục tiêu, kỹ năng cần phát triển, công nghệ cần sử dụng, và
-  các tiêu chí đánh giá theo từng giai đoạn.
+  Cách xây dựng file ClearPath cho team .NET Core: mục tiêu, kỹ năng, công nghệ
+  và tiêu chí đánh giá.
 ---
 
 # ClearPath cho Team .NET Core

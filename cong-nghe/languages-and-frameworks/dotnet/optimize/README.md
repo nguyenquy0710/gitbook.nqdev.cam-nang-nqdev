@@ -1,2 +1,2 @@
-# dotNET Optimize
+# Optimize
 

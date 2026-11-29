@@ -1,8 +1,7 @@
 ---
 description: >-
-  Lệnh DBCC SQLPERF(LOGSPACE) trong SQL Server được sử dụng để cung cấp thông
-  tin về trạng thái và không gian sử dụng của Transaction Log cho tất cả các cơ
-  sở dữ liệu trong instance SQL Server.
+  DBCC SQLPERF(LOGSPACE): kiểm tra trạng thái và không gian sử dụng transaction
+  log của mọi database trong instance.
 ---
 
 # DBCC SQLPERF

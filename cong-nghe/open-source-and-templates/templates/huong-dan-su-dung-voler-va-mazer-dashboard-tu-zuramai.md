@@ -1,8 +1,7 @@
 ---
 description: >-
-  Đây là hai bộ giao diện quản trị (Admin Dashboard) miễn phí và mã nguồn mở,
-  được phát triển trên nền tảng Bootstrap và cung cấp các chức năng mạnh mẽ,
-  giao diện thân thiện.
+  Hướng dẫn dùng Voler và Mazer — hai admin dashboard Bootstrap miễn phí, mã
+  nguồn mở từ Zuramai.
 ---
 
 # Hướng dẫn sử dụng Voler và Mazer Dashboard từ Zuramai

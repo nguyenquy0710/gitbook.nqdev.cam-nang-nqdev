@@ -1,8 +1,7 @@
 ---
 description: >-
-  Turborepo là high-performance build system cho JavaScript/TypeScript monorepo
-  của Vercel. Tìm hiểu kiến trúc, cài đặt và cách tối ưu CI/CD với task
-  caching, remote cache và task graph.
+  Turborepo: build system hiệu năng cao cho monorepo JS/TS — kiến trúc, cài đặt,
+  task caching và remote cache.
 ---
 
 # Turborepo — Build System Tối Ưu Cho Monorepo

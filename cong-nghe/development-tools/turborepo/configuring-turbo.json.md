@@ -1,8 +1,7 @@
 ---
 description: >-
-  Hướng dẫn chi tiết cấu hình turbo.json trong Turborepo — tasks, caching,
-  global options, environment variables, remote cache, boundaries và
-  experimental observability.
+  Cấu hình turbo.json: tasks, caching, global options, biến môi trường, remote
+  cache và boundaries.
 ---
 
 # Configuring turbo.json — Cấu Hình Chi Tiết

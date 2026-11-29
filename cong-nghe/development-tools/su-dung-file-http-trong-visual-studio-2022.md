@@ -1,7 +1,7 @@
 ---
 description: >-
-  Hướng dẫn sử dụng file .http và .rest tích hợp sẵn trong Visual Studio 2022 (v17.8+)
-  để gửi yêu cầu HTTP, kiểm thử REST API với biến môi trường không cần Postman.
+  Dùng file .http và .rest trong Visual Studio 2022 (v17.8+) để gửi HTTP request
+  và test REST API.
 ---
 
 # Sử dụng file .http trong Visual Studio 2022

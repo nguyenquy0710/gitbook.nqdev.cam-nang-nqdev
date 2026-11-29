@@ -1,4 +1,4 @@
-# Hướng dẫn xây dựng ứng dụng web bằng ASP.NET Core và Blazor trên nền .NET 8 LTS
+# Hướng dẫn xây dựng ứng dụng web bằng ASP.NET Core và Blazor trên nền .NET 8 LTS
 
 ## Tại sao chọn .NET 8 LTS?
 

@@ -1,8 +1,7 @@
 ---
 description: >-
-  Khám phá Airbyte, nền tảng tích hợp dữ liệu hàng đầu hỗ trợ ELT. Dễ dàng tích
-  hợp, chuyển đổi và tải dữ liệu với giao diện thân thiện người dùng. -
-  docs.airbyte.com
+  Airbyte: nền tảng tích hợp dữ liệu mã nguồn mở hỗ trợ ELT, kết nối nhiều nguồn
+  và đích dữ liệu.
 ---
 
 # Airbyte

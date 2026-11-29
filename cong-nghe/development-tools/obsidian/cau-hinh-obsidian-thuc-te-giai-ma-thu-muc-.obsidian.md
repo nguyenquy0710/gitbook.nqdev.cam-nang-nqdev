@@ -1,8 +1,7 @@
 ---
 description: >-
-  Giải mã cấu trúc thư mục .obsidian và phân tích file JSON cấu hình từ một
-  vault thực tế: app.json, core-plugins, daily-notes, hotkeys, workspace layout,
-  CSS snippets.
+  Giải mã thư mục .obsidian từ vault thực tế: app.json, core-plugins, daily-
+  notes, hotkeys, CSS snippets.
 ---
 
 # Cấu hình Obsidian thực tế — Giải mã thư mục .obsidian
