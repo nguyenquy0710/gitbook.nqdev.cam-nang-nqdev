@@ -1,3 +1,10 @@
+---
+description: >-
+  Hướng dẫn WinDbg: Các cú pháp cốt lõi khi phân tích Memory Dump: Khi đã có
+  trong tay một file memory dump, câu hỏi quan trọng không còn là _“dùng lệnh
+  nào?”_.
+---
+
 # Hướng dẫn WinDbg: Các cú pháp cốt lõi khi phân tích Memory Dump
 
 Khi đã có trong tay một file **memory dump**, câu hỏi quan trọng không còn là _“dùng lệnh nào?”_ mà là:

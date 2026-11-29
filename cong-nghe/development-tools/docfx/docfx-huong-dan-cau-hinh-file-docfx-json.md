@@ -1,3 +1,9 @@
+---
+description: >-
+  Cấu hình docfx.json: metadata, build, template và các tuỳ chọn quyết định cấu
+  trúc đầu ra của tài liệu DocFX.
+---
+
 # DocFX - Hướng dẫn cấu hình file docfx.json
 
 ## **Giới thiệu**

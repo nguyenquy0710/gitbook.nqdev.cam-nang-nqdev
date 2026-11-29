@@ -1,5 +1,7 @@
 ---
-description: Docker - Beginners | Intermediate | Advanced
+description: >-
+  Lab #2: dùng lệnh ADD trong Dockerfile để đưa file và giải nén archive vào
+  image, kèm kiểm tra kết quả.
 ---
 
 # Lab #2: Tạo một hình ảnh với lệnh ADD

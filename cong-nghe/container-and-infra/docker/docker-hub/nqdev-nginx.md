@@ -1,7 +1,7 @@
 ---
 description: >-
-  ViHAT's customized version of NGINX includes additional useful modules for
-  usage.
+  Image nqdev/nginx: NGINX tuỳ chỉnh của NQDEV với module mở rộng và tích hợp
+  Redis cho môi trường production.
 ---
 
 # nqdev/nginx

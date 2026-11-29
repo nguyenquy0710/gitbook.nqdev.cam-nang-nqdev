@@ -1,3 +1,10 @@
+---
+description: >-
+  Nền tảng tư duy hệ thống mà Dev không thể bỏ qua: Trong hành trình làm việc
+  với Linux, có một ngộ nhận rất phổ biến: _“Chỉ cần biết vài lệnh cơ bản là
+  đủ.”_\.
+---
+
 # Nền tảng tư duy hệ thống mà Dev không thể bỏ qua
 
 Trong hành trình làm việc với Linux, có một ngộ nhận rất phổ biến: _“Chỉ cần biết vài lệnh cơ bản là đủ.”_\

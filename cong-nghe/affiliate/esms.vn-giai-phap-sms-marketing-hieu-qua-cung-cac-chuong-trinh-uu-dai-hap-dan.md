@@ -1,3 +1,10 @@
+---
+description: >-
+  eSMS.vn: Giải pháp SMS Marketing hiệu quả cùng các chương trình ưu đãi hấp
+  dẫn: eSMS.vn là nền tảng cung cấp dịch vụ SMS Marketing và chăm sóc khách
+  hàng.
+---
+
 # eSMS.vn: Giải pháp SMS Marketing hiệu quả cùng các chương trình ưu đãi hấp dẫn
 
 **eSMS.vn** là nền tảng cung cấp dịch vụ **SMS Marketing** và chăm sóc khách hàng chuyên nghiệp hàng đầu tại Việt Nam. Với mục tiêu giúp doanh nghiệp tiếp cận khách hàng nhanh chóng, hiệu quả và tiết kiệm chi phí, eSMS không ngừng cải tiến dịch vụ và triển khai những chương trình ưu đãi hấp dẫn để đồng hành cùng khách hàng.

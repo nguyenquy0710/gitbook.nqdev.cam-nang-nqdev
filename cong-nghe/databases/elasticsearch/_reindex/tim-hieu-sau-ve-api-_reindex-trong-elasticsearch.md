@@ -1,3 +1,10 @@
+---
+description: >-
+  Tìm hiểu sâu về API _reindex trong Elasticsearch: API _reindex trong
+  Elasticsearch là một công cụ mạnh mẽ để sao chép hoặc chuyển đổi dữ liệu giữa
+  các index.
+---
+
 # Tìm hiểu sâu về API \_reindex trong Elasticsearch
 
 API **\_reindex** trong Elasticsearch là một công cụ mạnh mẽ để sao chép hoặc chuyển đổi dữ liệu giữa các index. Bằng cách sử dụng API này, bạn có thể sao chép dữ liệu từ index này sang index khác, thay đổi cấu trúc của dữ liệu trong quá trình sao chép, và thực hiện các thao tác phức tạp khác. Dưới đây là một cái nhìn chi tiết về các tính năng và tùy chọn hỗ trợ trong API `_reindex`.

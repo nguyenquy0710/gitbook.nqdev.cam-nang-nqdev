@@ -1,3 +1,9 @@
+---
+description: >-
+  Chuẩn hoá quy trình tạo SSL Let's Encrypt bằng script: tự động cấp và gia hạn
+  chứng chỉ cho production.
+---
+
 # Chuẩn hoá quy trình tạo SSL Let’s Encrypt bằng script cho Production
 
 Ở bài trước, **Cẩm nang NQDEV** đã phân tích vì sao **acme.sh + DNS-01** là lựa chọn tối ưu cho SSL production, đặc biệt trong kiến trúc hiện đại: Docker, HAProxy, Cloud, CI/CD.

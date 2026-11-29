@@ -1,3 +1,9 @@
+---
+description: >-
+  Dùng Docker dựng môi trường phát triển WordPress cục bộ: PHP, MySQL, wp-cli và
+  quy trình làm việc với plugin.
+---
+
 # Cách dùng Docker để phát triển ứng dụng Wordpress
 
 ## **Giới thiệu**

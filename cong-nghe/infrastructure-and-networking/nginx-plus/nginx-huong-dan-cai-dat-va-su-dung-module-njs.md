@@ -1,3 +1,9 @@
+---
+description: >-
+  NGINX: Hướng dẫn Cài đặt và Sử dụng Module njs: Module njs là một công cụ mạnh
+  mẽ giúp bạn mở rộng khả năng của NGINX bằng cách viết kịch bản tùy chỉnh sử.
+---
+
 # NGINX: Hướng dẫn Cài đặt và Sử dụng Module njs
 
 Module **njs** là một công cụ mạnh mẽ giúp bạn mở rộng khả năng của NGINX bằng cách viết kịch bản tùy chỉnh sử dụng JavaScript. Dưới đây là hướng dẫn chi tiết từng bước để cài đặt, viết mã, và triển khai module njs.

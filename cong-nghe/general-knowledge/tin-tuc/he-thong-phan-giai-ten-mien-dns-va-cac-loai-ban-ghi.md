@@ -1,3 +1,9 @@
+---
+description: >-
+  DNS là gì: cách phân giải tên miền hoạt động và ý nghĩa của từng loại bản ghi
+  A, AAAA, CNAME, MX, TXT, NS.
+---
+
 # Hệ thống phân giải tên miền (DNS) và các loại bản ghi
 
 ### **DNS là gì?**

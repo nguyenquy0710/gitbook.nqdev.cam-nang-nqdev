@@ -1,3 +1,9 @@
+---
+description: >-
+  Hướng dẫn WinDbg: Phân tích Memory Leak qua Memory Dump: Memory leak là một
+  trong những dạng sự cố âm thầm nhưng tàn phá nhất trong hệ thống production.
+---
+
 # Hướng dẫn WinDbg: Phân tích Memory Leak qua Memory Dump
 
 Memory leak là một trong những dạng sự cố **âm thầm nhưng tàn phá nhất** trong hệ thống production. Không crash ngay, không log rõ ràng, không stack trace trực tiếp. Chỉ có một dấu hiệu quen thuộc:\

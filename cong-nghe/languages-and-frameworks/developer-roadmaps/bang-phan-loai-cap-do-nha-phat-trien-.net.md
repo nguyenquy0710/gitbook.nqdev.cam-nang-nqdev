@@ -1,3 +1,10 @@
+---
+description: >-
+  Bảng phân loại cấp độ nhà phát triển .NET: Lập trình viên .NET (hay .NET
+  Developer) là một trong những vị trí quan trọng trong ngành công nghệ thông
+  tin.
+---
+
 # Bảng phân loại cấp độ nhà phát triển .NET
 
 Lập trình viên .NET (hay .NET Developer) là một trong những vị trí quan trọng trong ngành công nghệ thông tin, đóng vai trò xây dựng các ứng dụng từ nhỏ đến quy mô lớn. Dựa trên kinh nghiệm và mức độ thành thạo công nghệ, nhà phát triển .NET có thể được phân chia thành các cấp độ từ thấp đến cao, bao gồm **Junior Developer**, **Mid-Level Developer**, **Senior Developer**, **Tech Lead/Architect**, và **Principal Engineer**. Dưới đây là chi tiết về từng cấp độ, kỹ năng cần có, và trách nhiệm chính.

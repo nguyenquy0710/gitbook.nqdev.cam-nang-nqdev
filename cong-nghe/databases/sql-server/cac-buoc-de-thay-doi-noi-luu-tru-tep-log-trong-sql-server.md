@@ -1,3 +1,9 @@
+---
+description: >-
+  Thay đổi vị trí lưu tệp log của database trong SQL Server: detach, di chuyển
+  file và attach lại an toàn.
+---
+
 # Các bước để thay đổi nơi lưu trữ tệp log trong SQL Server
 
 Để thay đổi vị trí lưu trữ tệp **log** của một cơ sở dữ liệu trong SQL Server, bạn cần làm theo các bước dưới đây. Việc này giúp bạn quản lý không gian lưu trữ hiệu quả hơn, đặc biệt là khi ổ đĩa lưu trữ log hiện tại đầy hoặc nếu bạn muốn tách các tệp log và dữ liệu ra khỏi nhau để cải thiện hiệu suất.

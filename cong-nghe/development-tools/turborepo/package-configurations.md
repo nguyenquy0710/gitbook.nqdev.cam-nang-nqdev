@@ -1,6 +1,8 @@
 ---
 title: Package Configurations
-description: Learn how to configure Turborepo tasks on a per-package basis.
+description: >-
+  Cấu hình Turborepo theo từng package qua thuộc tính turbo trong package.json
+  và cách kế thừa cấu hình gốc.
 product: turborepo
 type: reference
 summary: Configure Turborepo tasks within individual packages using the `turbo` property in `package.json`.

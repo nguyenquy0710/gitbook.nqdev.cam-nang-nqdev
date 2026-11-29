@@ -1,3 +1,9 @@
+---
+description: >-
+  HAProxy: mở rộng logic cân bằng tải bằng Lua và tích hợp Redis để chia sẻ
+  session giữa các backend.
+---
+
 # HAProxy - Lập trình Lua và tích hợp Redis
 
 HAProxy là một giải pháp cân bằng tải (load balancer) mạnh mẽ, được sử dụng rộng rãi trong các hệ thống có hiệu suất cao. Một trong những điểm mạnh của HAProxy là khả năng mở rộng thông qua ngôn ngữ lập trình Lua, giúp quản trị viên linh hoạt hơn khi xử lý các yêu cầu và logic phức tạp.

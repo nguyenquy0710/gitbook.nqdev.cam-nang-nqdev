@@ -1,5 +1,7 @@
 ---
-description: Docker - Beginners | Intermediate | Advanced
+description: >-
+  Bắt đầu với Docker: container là gì, lợi ích so với máy ảo, cài đặt và chạy
+  container đầu tiên.
 ---
 
 # Getting Started with Docker

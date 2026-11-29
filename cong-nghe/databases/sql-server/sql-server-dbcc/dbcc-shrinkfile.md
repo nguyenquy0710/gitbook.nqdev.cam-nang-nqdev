@@ -1,6 +1,7 @@
 ---
 description: >-
-  https://learn.microsoft.com/en-us/sql/t-sql/database-console-commands/dbcc-shrinkfile-transact-sql?view=sql-server-ver16
+  DBCC SHRINKFILE: thu nhỏ từng tệp dữ liệu hoặc tệp log, cú pháp, tuỳ chọn và
+  khi nào không nên dùng.
 ---
 
 # DBCC SHRINKFILE

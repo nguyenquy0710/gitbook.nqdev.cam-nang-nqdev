@@ -1,5 +1,7 @@
 ---
-description: Từ viết script sang xây nền tảng tự động hóa thông minh
+description: >-
+  Series AI Driven Automation: từ viết script rời rạc sang xây nền tảng tự động
+  hoá có tư duy hệ thống.
 ---
 
 # SERIES: AI Driven Automation

@@ -1,3 +1,9 @@
+---
+description: >-
+  DocFX - Hướng dẫn sử dụng và tùy chỉnh Template: Template trong DocFX là công
+  cụ mạnh mẽ giúp bạn tùy chỉnh giao diện và cách hiển thị tài liệu của mình.
+---
+
 # DocFX - Hướng dẫn sử dụng và tùy chỉnh Template
 
 ## **Giới thiệu**

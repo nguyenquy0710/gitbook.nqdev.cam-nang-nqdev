@@ -1,3 +1,9 @@
+---
+description: >-
+  Phân tích các phương pháp caching trong .NET Core và .NET Framework: memory
+  cache, distributed cache và khi nào dùng loại nào.
+---
+
 # Phân tích các phương pháp Caching dữ liệu trong .NET Core và .NET Framework
 
 Trong một dự án .NET, caching là một kỹ thuật quan trọng giúp cải thiện hiệu suất và giảm tải cho hệ thống bằng cách lưu trữ tạm thời dữ liệu để tránh truy vấn lặp lại từ nguồn gốc (database, API bên ngoài, hoặc file system).

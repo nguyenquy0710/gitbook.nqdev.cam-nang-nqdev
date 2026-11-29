@@ -1,5 +1,7 @@
 ---
-description: Bài viết được sự cho phép của tác giả Lưu Bình An
+description: >-
+  useRef trong React: giữ giá trị cố định giữa các lần render mà không gây re-
+  render, kèm ví dụ thực tế.
 ---
 
 # Hiểu về hook useRef của React như thế nào cho đúng

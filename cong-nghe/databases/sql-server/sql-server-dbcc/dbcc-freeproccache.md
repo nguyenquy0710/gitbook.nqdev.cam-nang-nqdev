@@ -1,5 +1,7 @@
 ---
-description: 'DBCC FREEPROCCACHE: Cách hoạt động và Ứng dụng trong SQL Server'
+description: >-
+  DBCC FREEPROCCACHE: xoá plan cache khỏi bộ nhớ, khi nào cần dùng và rủi ro
+  hiệu năng đi kèm.
 ---
 
 # DBCC FREEPROCCACHE

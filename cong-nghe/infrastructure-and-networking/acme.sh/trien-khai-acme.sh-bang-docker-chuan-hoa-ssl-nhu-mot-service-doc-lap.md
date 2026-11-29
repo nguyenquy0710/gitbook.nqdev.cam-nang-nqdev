@@ -1,3 +1,9 @@
+---
+description: >-
+  Triển khai acme.sh bằng Docker: chuẩn hoá SSL như một service độc lập, tự gia
+  hạn và giám sát.
+---
+
 # Triển khai acme.sh bằng Docker: Chuẩn hoá SSL như một Service độc lập
 
 Sau hai bài trước, **Cẩm nang NQDEV** đã lần lượt làm rõ hai tầng quan trọng:

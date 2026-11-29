@@ -1,5 +1,7 @@
 ---
-description: Download the best Free Themes & Templates developed by Creative Tim.
+description: >-
+  Bộ theme và template miễn phí của Creative Tim: dashboard, landing page và UI
+  kit cho dự án web.
 ---
 
 # Free Themes and Templates from Creative Tim

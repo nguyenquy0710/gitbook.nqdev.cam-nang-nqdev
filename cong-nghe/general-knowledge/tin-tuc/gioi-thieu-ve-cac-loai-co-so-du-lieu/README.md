@@ -8,6 +8,10 @@ description: >-
 
 Trong thế giới phát triển phần mềm, cơ sở dữ liệu (CSDL) là một thành phần quan trọng giúp lưu trữ, truy vấn và quản lý thông tin. Tùy thuộc vào yêu cầu của dự án và ứng dụng cụ thể, bạn có thể lựa chọn nhiều loại cơ sở dữ liệu khác nhau. Bài viết này sẽ giới thiệu tổng quan về một số loại cơ sở dữ liệu phổ biến như HSQLDB, MySQL, PostgreSQL, SQL Server, MongoDB, SQLite, và các loại khác.
 
+## Nội dung trong mục
+
+* [HSQLDB (HyperSQL Database)](1.-hsqldb-hypersql-database.md)
+
 ## [1. **HSQLDB (HyperSQL Database)**](1.-hsqldb-hypersql-database.md)
 
 HSQLDB là một cơ sở dữ liệu quan hệ viết bằng Java, được sử dụng phổ biến trong các ứng dụng Java vì khả năng nhúng (embedded) của nó. HSQLDB hỗ trợ cả chế độ in-memory (chỉ lưu trữ dữ liệu trong RAM) và disk-based (lưu trữ trên ổ đĩa). Một số đặc điểm nổi bật của HSQLDB bao gồm:

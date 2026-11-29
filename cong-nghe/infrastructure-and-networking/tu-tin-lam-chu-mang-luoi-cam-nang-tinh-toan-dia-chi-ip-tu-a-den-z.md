@@ -1,3 +1,9 @@
+---
+description: >-
+  Tính toán địa chỉ IP từ A đến Z: subnet mask, CIDR, chia mạng con và cách tính
+  nhanh dải host khả dụng.
+---
+
 # Tự tin làm chủ mạng lưới: Cẩm nang tính toán địa chỉ IP từ A đến Z
 
 ## Tìm hiểu về cách tính địa chỉ IP

@@ -1,3 +1,9 @@
+---
+description: >-
+  Hướng Dẫn Cài Đặt Varnish Cache với HAProxy Sử Dụng Docker Compose: Trong bài
+  viết này, mình sẽ hướng dẫn bạn cách sử dụng Docker Compose để triển khai.
+---
+
 # Hướng Dẫn Cài Đặt Varnish Cache với HAProxy Sử Dụng Docker Compose
 
 Trong bài viết này, mình sẽ hướng dẫn bạn cách sử dụng **Docker Compose** để triển khai **Varnish Cache** kết hợp với **HAProxy**, giúp tối ưu hóa việc cân bằng tải (load balancing) và caching cho các dịch vụ web. Cấu hình này rất hữu ích khi bạn muốn sử dụng Varnish để caching các yêu cầu HTTP và HAProxy để cân bằng tải giữa nhiều backend server.

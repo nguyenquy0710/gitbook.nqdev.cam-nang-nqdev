@@ -1,5 +1,7 @@
 ---
-description: 'Tập lệnh Linux hay dùng: Nền tảng bắt buộc cho lập trình viên hiện đại'
+description: >-
+  Tập lệnh Linux hay dùng: quản lý gói, xem tài nguyên, xử lý ổ đĩa và thao tác
+  hệ thống cho lập trình viên.
 ---
 
 # Tập lệnh Linux hay dùng
@@ -9,6 +11,10 @@ Trong thế giới phát triển phần mềm ngày nay, Linux không còn là l
 Bài viết này trong **Cẩm nang NQDEV** sẽ hệ thống lại các nhóm lệnh Linux quan trọng nhất, không chỉ dừng ở “biết lệnh”, mà hướng tới **hiểu đúng – dùng đúng – dùng hiệu quả** trong thực tế.
 
 ***
+
+## Nội dung trong mục
+
+* [Nền tảng tư duy hệ thống mà Dev không thể bỏ qua](nen-tang-tu-duy-he-thong-ma-dev-khong-the-bo-qua.md)
 
 ### 1. Quản lý gói cài đặt – Nền móng của hệ thống Linux
 

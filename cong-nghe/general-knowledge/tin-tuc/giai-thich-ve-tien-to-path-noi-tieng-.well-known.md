@@ -1,3 +1,9 @@
+---
+description: >-
+  Giải thích về Tiền Tố Path Nổi Tiếng – /.well-known: Tiền tố path /.well-known
+  là một tiêu chuẩn được định nghĩa bởi IETF (Internet Engineering Task Force).
+---
+
 # Giải thích về Tiền Tố Path Nổi Tiếng – /.well-known
 
 ## **1. Tổng quan về tiền tố Path nổi tiếng `/.well-known`**

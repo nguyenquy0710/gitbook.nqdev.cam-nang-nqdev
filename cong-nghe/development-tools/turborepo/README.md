@@ -8,6 +8,18 @@ description: >-
 
 Turborepo là **high-performance build system** cho JavaScript và TypeScript codebase, được phát triển bởi **Vercel**. Nó giải quyết vấn đề scaling của monorepo bằng cách tối ưu task scheduling, caching thông minh và parallel execution.
 
+## Nội dung trong mục
+
+* [Cấu hình turbo.json chi tiết](configuring-turbo.json.md)
+* [Chạy và quản lý task](running-tasks.md)
+* [Caching: không bao giờ làm lại việc đã làm](caching-guide.md)
+* [Lọc workspace với --filter](filtering-workspaces.md)
+* [Biến môi trường và cache key](environment-variables.md)
+* [Cấu trúc monorepo](structuring-monorepo.md)
+* [Cấu hình theo package](package-configurations.md)
+* [Biến môi trường hệ thống](system-environment-variables.md)
+* [Đặc tả glob cho file](file-glob-specification.md)
+
 ## 1. Tổng quan <a href="#id-1" id="id-1"></a>
 
 Monorepo — nhiều package trong một repo — mang lại lợi ích về chia sẻ code, quản lý dependency tập trung, nhưng **rất khó scale**. Mỗi workspace có test suite, lint, build riêng. Một monorepo có thể có **hàng ngàn tasks** cần thực thi.

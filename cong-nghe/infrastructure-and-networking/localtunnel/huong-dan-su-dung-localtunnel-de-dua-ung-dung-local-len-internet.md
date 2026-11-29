@@ -1,3 +1,9 @@
+---
+description: >-
+  Hướng dẫn sử dụng Localtunnel để đưa ứng dụng Local lên Internet: Localtunnel
+  là một công cụ mã nguồn mở tuyệt vời, giúp bạn chia sẻ ứng dụng web đang chạy.
+---
+
 # Hướng dẫn sử dụng Localtunnel để đưa ứng dụng Local lên Internet
 
 Localtunnel là một công cụ mã nguồn mở tuyệt vời, giúp bạn chia sẻ ứng dụng web đang chạy trên máy local ra internet mà không cần phải lo lắng về cấu hình DNS hay firewall phức tạp. Đây là lựa chọn hoàn hảo cho các lập trình viên muốn nhanh chóng chia sẻ bản demo, kiểm tra ứng dụng trên thiết bị di động, hoặc debug từ xa.

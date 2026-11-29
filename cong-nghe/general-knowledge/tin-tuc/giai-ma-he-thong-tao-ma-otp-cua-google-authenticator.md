@@ -1,3 +1,10 @@
+---
+description: >-
+  Giải mã Hệ thống tạo mã OTP của Google Authenticator: Bảo mật hai lớp (2FA -
+  Two-Factor Authentication) đã trở thành giải pháp phổ biến để bảo vệ tài
+  khoản.
+---
+
 # Giải mã Hệ thống tạo mã OTP của Google Authenticator
 
 ## **Giới thiệu**

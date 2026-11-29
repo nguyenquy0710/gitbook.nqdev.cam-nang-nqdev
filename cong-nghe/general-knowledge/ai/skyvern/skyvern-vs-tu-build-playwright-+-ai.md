@@ -1,3 +1,9 @@
+---
+description: >-
+  Skyvern và tự build Playwright + AI: so sánh chi phí, độ ổn định và khi nào
+  nên chọn hướng nào.
+---
+
 # Skyvern vs Tự build Playwright + AI
 
 <figure><img src="https://raw.githubusercontent.com/nqdev-storage/s3-001/main/gitbook/blogs/cong-nghe/skyvern-vs-tu-build-playwright-ai-001.png" alt="skyvern-vs-tu-build-playwright-ai"><figcaption><p>Skyvern vs Tự build Playwright + AI</p></figcaption></figure>

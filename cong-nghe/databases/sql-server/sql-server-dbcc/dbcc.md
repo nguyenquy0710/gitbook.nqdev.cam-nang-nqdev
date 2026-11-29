@@ -1,7 +1,7 @@
 ---
 description: >-
-  DBCC - Database console commands |
-  https://learn.microsoft.com/en-us/sql/t-sql/database-console-commands/database-console-commands?view=sql-server-ver16
+  DBCC (Database Console Commands) trong SQL Server: phân nhóm lệnh kiểm tra,
+  bảo trì và chẩn đoán hệ thống.
 ---
 
 # DBCC

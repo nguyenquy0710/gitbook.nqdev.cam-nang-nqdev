@@ -1,3 +1,9 @@
+---
+description: >-
+  Lab #1: viết Dockerfile tạo image có cài Git, build và kiểm tra kết quả trong
+  container.
+---
+
 # Lab #1: Tạo một hình ảnh có cài đặt GIT
 
 ### Tạo Dockerfile

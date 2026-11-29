@@ -1,3 +1,9 @@
+---
+description: >-
+  Kiến trúc Monolithic vs Microservices: ưu nhược điểm, chi phí vận hành và cách
+  chọn kiến trúc phù hợp quy mô dự án.
+---
+
 # Kiến Trúc Monolithic và Microservices: Lựa Chọn Phù Hợp Cho Dự Án Của Bạn
 
 ## **Giới thiệu**
