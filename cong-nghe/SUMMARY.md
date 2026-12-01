@@ -13,6 +13,7 @@
     * [Dev Blogs](languages-and-frameworks/dotnet/dev-blogs/README.md)
       * [Versions of .NET](languages-and-frameworks/dotnet/dev-blogs/versions-of-.net/README.md)
         * [Cập nhật từ .NET 9 lên .NET 10: Những thay đổi quan trọng](languages-and-frameworks/dotnet/dev-blogs/versions-of-.net/cap-nhat-tu-.net-9-len-.net-10-nhung-thay-doi-quan-trong.md)
+        * [.NET 11: Có gì mới và những điểm cần lưu ý khi nâng cấp](languages-and-frameworks/dotnet/dev-blogs/versions-of-.net/dotnet-11-co-gi-moi-va-nhung-diem-can-luu-y-khi-nang-cap.md)
       * [ASP.NET Core Web API với ASP.NET Core Web API (Native AOT): Bạn nên chọn loại nào?](languages-and-frameworks/dotnet/dev-blogs/asp.net-core-web-api-voi-asp.net-core-web-api-native-aot-ban-nen-chon-loai-nao.md)
       * [Hướng dẫn xây dựng ứng dụng multi-tenant với .NET Core và MongoDB](languages-and-frameworks/dotnet/dev-blogs/huong-dan-xay-dung-ung-dung-multi-tenant-voi-.net-core-va-mongodb.md)
       * [Visual Studio 2022 v17.14 (Cập nhật tháng 10/2025) – Kích hoạt Copilot Memories để AI “ghi nhớ”](languages-and-frameworks/dotnet/dev-blogs/visual-studio-2022-v17.14-cap-nhat-thang-10-2025-kich-hoat-copilot-memories-de-ai-ghi-nho.md)
