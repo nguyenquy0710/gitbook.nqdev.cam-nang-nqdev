@@ -18,9 +18,11 @@ Mục này gom các bài viết về **công cụ dùng trong quá trình phát 
 * [Penpot](penpot/README.md)
 * [MaxKB](maxkb/README.md)
 * [Turborepo](turborepo/README.md)
+* [GitHub CLI 2.106: bảy lỗ hổng terminal và thay đổi `gh auth logout`](github-cli-2-106-bay-lo-hong-terminal-va-thay-doi-gh-auth-logout.md)
 * [AI CLI tools](ai-cli-tools/README.md)
   * [Claude Code](ai-cli-tools/claude-code/README.md)
   * [OpenCode](ai-cli-tools/opencode/README.md)
+* [GitLab CLI (glab)](gitlab-cli/README.md)
 
 ## Gợi ý lộ trình
 

@@ -23,3 +23,6 @@ bun.lock
 *.log
 tmp/
 .cache/
+
+# Điểm tin (briefing) — tài liệu cá nhân, không commit
+news/

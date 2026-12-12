@@ -21,6 +21,7 @@ Bộ bài về **OpenCode** — công cụ lập trình bằng AI chạy trong t
 * [Tạo agent tùy chỉnh cho OpenCode](tao-agent-tuy-chinh-cho-opencode.md)
 * [Tạo slash command cho OpenCode](tao-command-slash-cho-opencode.md)
 * [Tạo skill cho OpenCode](tao-skill-cho-opencode.md)
+* [OpenCode Browser lưu ở đâu](opencode-browser-luu-o-dau.md)
 
 ## Gợi ý cách đọc
 
