@@ -327,4 +327,4 @@
   * [eSMS.vn: Giải pháp SMS Marketing hiệu quả cùng các chương trình ưu đãi hấp dẫn](affiliate/esms.vn-giai-phap-sms-marketing-hieu-qua-cung-cac-chuong-trinh-uu-dai-hap-dan.md)
   * [Kira AI: Nền tảng API AI toàn diện cho lập trình viên và doanh nghiệp](affiliate/kiraai.vn-nen-tang-api-ai-toan-dien-cho-lap-trinh-vien.md)
   * [Vilao AI: bảng giá thực tế theo provider và cách bắt đầu](affiliate/vilao-ai-bang-gia-thuc-te-theo-provider-va-cach-dang-ky.md)
-  * [100milionseek: 100 triệu token miễn phí DeepSeek V4.1 Flash và cách bắt đầu](affiliate/100milionseek-100-trieu-token-mien-phi-deepseek-v4.1-flash-va-cach-bat-dau.md)
+  * [100milionseek: 100 triệu token miễn phí](affiliate/100milionseek-100-trieu-token-mien-phi.md)
