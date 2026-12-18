@@ -11,3 +11,4 @@ description: >-
 ## Nội dung trong mục
 
 * [Hướng dẫn kiểm tra, bật và tắt logging tường lửa Windows](huong-dan-kiem-tra-bat-va-tat-logging-tuong-lua-windows.md)
+* [PowerShell — Group kết nối TCP theo IP + PID (kèm tên process)](group-ket-noi-tcp-theo-ip-va-pid-bang-powershell.md)
