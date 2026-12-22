@@ -24,5 +24,8 @@ bun.lock
 tmp/
 .cache/
 
+# Graphify output (generated knowledge graph)
+graphify-out/
+
 # Điểm tin (briefing) — tài liệu cá nhân, không commit
 news/
