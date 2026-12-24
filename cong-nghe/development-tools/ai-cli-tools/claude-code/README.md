@@ -25,6 +25,7 @@ Bộ bài về **Claude Code** — từ cài đặt, các lệnh hằng dùng t�
 * [Claude Code Workflow — Framework tổ chức dự án phân tầng](claude-code-workflow.md)
 * [Các model Claude hiện tại](cac-model-claude-hien-tai.md)
 * [Cấu hình model trong Claude Code](cau-hinh-model-trong-claude-code.md)
+* [Tham khảo `claude --help` — Tùy chọn và lệnh con](tham-khao-claude-code-help-tuy-chon-va-lenh.md)
 
 ## Gợi ý cách đọc
 

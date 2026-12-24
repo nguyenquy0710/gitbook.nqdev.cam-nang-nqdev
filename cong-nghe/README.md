@@ -121,6 +121,21 @@ Khi theo dõi **Cẩm nang NQDEV**, bạn sẽ:
 
 
 
+### Lộ trình đọc gợi ý (bắt đầu từ đây) <a href="#lo-trinh-doc" id="lo-trinh-doc"></a>
+
+Nếu bạn mới vào **Cẩm nang NQDEV**, nên đọc theo thứ tự:
+
+1. [Languages & Frameworks](languages-and-frameworks/README.md) → dotNET / NodeJS
+2. [Databases](databases/README.md) → SQL Server / PostgreSQL
+3. [Operating Systems](operating-systems/README.md) → Linux
+4. [Container & Infra](container-and-infra/README.md) → Docker / Kubernetes
+5. [Development Tools](development-tools/README.md) → AI CLI tools / Turborepo
+6. [General Knowledge](general-knowledge/README.md) → AI / Tin tức
+
+**Bài tiếp theo gợi ý:** [Languages & Frameworks](languages-and-frameworks/README.md)
+
+***
+
 <p align="center">☕ <strong>Ủng hộ dự án tại</strong>: <a href="https://me.momo.vn/nhquydev">Mua cà phê cho NQDEV</a>.</p>
 
 <figure><img src="https://img.vietqr.io/image/MB-VQRQAAXGO9340-gjSyj8L.png?amount=10000&#x26;accountName=NGUYEN%20HUU%20QUY&#x26;addInfo=Mua%20ca%20phe%20cho%20NQDEV" alt=""><figcaption></figcaption></figure>

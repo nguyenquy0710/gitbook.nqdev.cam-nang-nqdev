@@ -2,7 +2,7 @@
 
 * [Giới thiệu](README.md)
 * [Cheat Sheet](cheat-sheet/README.md)
-* [Công nghệ](cong-nghe/README.md)
+* [Công nghệ](cong-nghe/README.md) — Bắt đầu từ đây
 * [Cuộc sống](cuoc-song/README.md)
 * [Hỏi đáp](hoi-dap/README.md)
 * [Liên hệ](lien-he/README.md)

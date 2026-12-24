@@ -11,6 +11,10 @@ description: >-
 ## Nội dung trong mục
 
 * [Versions of .NET](versions-of-.net/README.md)
-* [ASP.NET Core Web API với ASP.NET Core Web API (Native AOT): Bạn nên chọn loại nào?](asp.net-core-web-api-voi-asp.net-core-web-api-native-aot-ban-nen-chon-loai-nao.md)
-* [Hướng dẫn xây dựng ứng dụng multi-tenant với .NET Core và MongoDB](huong-dan-xay-dung-ung-dung-multi-tenant-voi-.net-core-va-mongodb.md)
-* [Visual Studio 2022 v17.14 (Cập nhật tháng 10/2025) – Kích hoạt Copilot Memories để AI “ghi nhớ”](visual-studio-2022-v17.14-cap-nhat-thang-10-2025-kich-hoat-copilot-memories-de-ai-ghi-nho.md)
+* Architecture
+  * [ASP.NET Core Web API với ASP.NET Core Web API (Native AOT): Bạn nên chọn loại nào?](asp.net-core-web-api-voi-asp.net-core-web-api-native-aot-ban-nen-chon-loai-nao.md)
+  * [Hướng dẫn xây dựng ứng dụng multi-tenant với .NET Core và MongoDB](huong-dan-xay-dung-ung-dung-multi-tenant-voi-.net-core-va-mongodb.md)
+* Tooling
+  * [Visual Studio 2022 v17.14 (Cập nhật tháng 10/2025) – Kích hoạt Copilot Memories để AI “ghi nhớ”](visual-studio-2022-v17.14-cap-nhat-thang-10-2025-kich-hoat-copilot-memories-de-ai-ghi-nho.md)
+
+**Bài tiếp theo gợi ý:** [NodeJS](../../nodejs/README.md)
