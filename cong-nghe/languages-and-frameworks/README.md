@@ -19,6 +19,8 @@ Mục này gom các bài viết về **ngôn ngữ lập trình và framework** 
   * [NextJS](nodejs/nextjs/README.md)
   * [ReactJS](nodejs/reactjs/README.md)
   * [LoopBack](nodejs/loopback/README.md)
+* [Golang](golang/README.md)
+  * [Cheatsheet cú pháp Go cho người mới](golang/cheatsheet-go-cho-nguoi-moi.md)
 * [Developer Roadmaps](developer-roadmaps/README.md)
 
 ## Nên đọc theo thứ tự nào?
