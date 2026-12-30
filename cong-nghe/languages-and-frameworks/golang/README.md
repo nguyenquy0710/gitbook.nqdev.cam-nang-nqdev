@@ -11,6 +11,7 @@ Mục này gom các bài về **ngôn ngữ Go** — từ cú pháp cơ bản, c
 ## Nội dung trong mục
 
 * [Cheatsheet cú pháp Go cho người mới](cheatsheet-go-cho-nguoi-moi.md)
+* [Debug Go trong VS Code: cấu hình Delve, launch.json và attach process](debug-go-trong-vscode.md)
 
 ## Gợi ý cách đọc
 
