@@ -29,6 +29,8 @@
       * [Tìm hiểu sâu hơn về useEffect từ A-Z](languages-and-frameworks/nodejs/reactjs/tim-hieu-sau-hon-ve-useeffect-tu-a-z.md)
     * [LoopBack](languages-and-frameworks/nodejs/loopback/README.md)
       * [Hướng dẫn cài đặt LoopBack 4 và khởi tạo dự án đầu tiên](languages-and-frameworks/nodejs/loopback/huong-dan-cai-dat-loopback-4-va-khoi-tao-du-an-dau-tien.md)
+  * [Golang](languages-and-frameworks/golang/README.md)
+    * [Cheatsheet cú pháp Go cho người mới](languages-and-frameworks/golang/cheatsheet-go-cho-nguoi-moi.md)
   * [Developer Roadmaps](languages-and-frameworks/developer-roadmaps/README.md)
     * [Developer Roadmaps: Mô tả chi tiết](languages-and-frameworks/developer-roadmaps/developer-roadmaps-mo-ta-chi-tiet.md)
     * [Roadmaps: ASP.NET Core Developer](languages-and-frameworks/developer-roadmaps/roadmaps-asp.net-core-developer.md)
